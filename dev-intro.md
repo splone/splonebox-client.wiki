@@ -5,7 +5,7 @@ and read the [msgpack-rpc](https://github.com/msgpack-rpc/msgpack-rpc/blob/maste
 specification. Every client is essentially a RPC client and server where the messages
 are relayed by the splonebox.
 
- ## API
+## API
 The API implements the interface for plug-in developers. Calls and responses
 specified in the [Protocol](dev-protocol) are handles here. The classes defined
 here make use of the *RPC* module and **only** implement high level interfaces.
