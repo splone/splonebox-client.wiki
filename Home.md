@@ -9,6 +9,8 @@ might change heavily in the future and, as of now, no backwards compatibility is
 guaranteed!
 
 ## Documentation
+### For All
+* [Error Codes](gen-errors)
 ### For Client Developers
 * [Introduction](client-intro)
 * [Creating a Client](client-creation)
