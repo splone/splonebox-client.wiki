@@ -7,15 +7,21 @@ the "add function" we registered earlier:
 # Note here as well, the apikey should be obsolete soon
 result = plug.run("<apikey>", "add", [5,11])
 
-res = result.get_result() # blocking by default
+try:
+  res = result.get_result() # blocking by default
+except RemoteError:
+  # ..
+  pass
 
-if(res[0] == -1):
-  # handle error
-  print(res[1][0]) # error number
-  print(res[1][1]) # error message
-else:
-  assert(res[1][0] == 16)
+assert(res[0] == 16)
 ```
+
+The format of the result is defined by the author of the corresponding plug-in, but always a list. Make sure you read and understand their specifications.
+
+If anything goes wrong during the execution a RemoteError is raised.
+
+
+
 The `Result` class has some methods you should check out.
 
 *Note: Run calls are asynchronous by default!*
