@@ -9,14 +9,17 @@ might change heavily in the future and, as of now, no backwards compatibility is
 guaranteed!
 
 ## Documentation
+
 ### For All
 * [Error Codes](gen-errors)
+
 ### For Client Developers
 * [Introduction](client-intro)
 * [Creating a Client](client-creation)
 * [Connecting and Registering](client-con-reg)
 * [Adding Remote Functions](client-add-fun)
 * [Calling a Remote Function](client-run)
+
 ### For Library Developers
 * [Introduction](dev-intro)
 * [Notes](dev-notes)
