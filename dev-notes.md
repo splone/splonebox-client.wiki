@@ -2,6 +2,18 @@
 
 This is just a list of things that might be of interest.
 
+## Usage
+Right now imports have to use the full "path".
+
+```python
+# GOOD:
+from Splonecli.Api.remotefunction import RemoteFunction
+
+# BAD:
+from Api.remotefunction import RemoteFunction
+```
+> Don't ask why.. This will be fixed
+
 ## Development
 + Currently Lists are not supported as arguments for run calls.
 + If a function is not annotated properly, The function will be ignored
