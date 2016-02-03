@@ -1,6 +1,6 @@
 # Connecting and Registering at the Core
 
-After you created your `Plugin` object, connecting and registering the plug-in,
+After you created your `Plugin` object, connecting and registering the plug-in 
 is quite simple.
 
 ```python
