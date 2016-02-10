@@ -24,5 +24,5 @@ guaranteed!
 * [Introduction](dev-intro)
 * [Notes](dev-notes)
 * [Overview](dev-overview)
-* [Protocol](dev-protocol)
+* [Protocol](https://github.com/splone/splonebox-core/wiki/API)
 * [Testing](dev-testing)
