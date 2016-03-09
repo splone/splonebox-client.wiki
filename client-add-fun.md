@@ -9,7 +9,7 @@ from Splonecli.Api.plugin import RemoteFunction
 
 
 @RemoteFunction
-def add(a: ctypes.int64, b: ctypes.int64):
+def add(a: ctypes.c_int64, b: ctypes.c_int64):
   """Adds two numbers"""
   return a + b
 ```
