@@ -5,7 +5,7 @@ If you define a remote function you need to specify the argument types using
 ```python
 import ctypes
 
-from Splonecli.Api.plugin import RemoteFunction
+from splonecli.api.plugin import RemoteFunction
 
 
 @RemoteFunction
