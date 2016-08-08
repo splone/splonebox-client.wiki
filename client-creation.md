@@ -4,11 +4,9 @@ A client (or plug-in) is created using the `Plugin` class.
 ```python
 from splonecli.api.plugin import Plugin
 
-my_plugin = Plugin("<apikey>", "<name>", "<desc>", "<author>", "license")
+my_plugin = Plugin("<name>", "<desc>", "<author>", "license")
 ```
 #### Where:
-+ *api key*: Api key (This is currently an identifier for the plug-in but should
-  be irrelevant in future releases)
 + *name*: Name of the plug-in
 + *desc*: Description of the plug-in
 + *author*: Author of the plug-in
@@ -19,5 +17,5 @@ You may initialize your plug-in with the optional `debug=True` parameter. This
 will output some information using pythons built-in `logging` module.
 
 ```python
-Plugin("<apikey>", "<name>", "<desc>", "<author>", "license", debug=True)
+Plugin("<name>", "<desc>", "<author>", "license", debug=True)
 ```
