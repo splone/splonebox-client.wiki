@@ -19,6 +19,7 @@ guaranteed!
 * [Connecting and Registering](client-con-reg)
 * [Adding Remote Functions](client-add-fun)
 * [Calling a Remote Function](client-run)
+* [Handling Results](client-handle-results)
 
 ### For Library Developers
 * [Introduction](dev-intro)
