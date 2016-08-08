@@ -15,7 +15,7 @@ except RemoteError:
 assert(res[0] == 16)
 ```
 
-The format of the result is defined by the author of the corresponding plug-in, but always a list. Make sure you read and understand their specifications.
+The format of the result is defined by the author of the corresponding plug-in, but always in a list. Make sure you read and understand their specifications.
 
 If anything goes wrong during the execution a RemoteError is raised.
 
