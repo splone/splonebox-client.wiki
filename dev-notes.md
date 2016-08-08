@@ -3,8 +3,7 @@
 This is just a list of things that might be of interest.
 
 ## Usage
-Right now imports have to use the full "path".
-
+To avoid problems, always use the full "path" for imports:
 ```python
 # GOOD:
 from Splonecli.Api.remotefunction import RemoteFunction
@@ -12,7 +11,6 @@ from Splonecli.Api.remotefunction import RemoteFunction
 # BAD:
 from Api.remotefunction import RemoteFunction
 ```
-> Don't ask why.. This will be fixed
 
 ## Development
 + Currently, lists are not supported as arguments for run calls.
