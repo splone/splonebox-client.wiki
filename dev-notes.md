@@ -15,15 +15,9 @@ from Api.remotefunction import RemoteFunction
 > Don't ask why.. This will be fixed
 
 ## Development
-+ Currently Lists are not supported as arguments for run calls.
++ Currently, lists are not supported as arguments for run calls.
 + If a function is not annotated properly, The function will be ignored
 + A mechanism to store results locally could be nice
-
-### WIP
-
-+ Results may contain strings. Since we don't distinguish between strings and
-binary data we have to find a mechanism to separate them later. (Or let users
-  of the library handle this problem)
 
 ## Testing
 + If you register functions during a test, make sure you erase them afterwards:
