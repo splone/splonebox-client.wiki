@@ -16,4 +16,4 @@ except RemoteError as e:
 
 If the register call fails, a `RemoteError` exception is raised.
 
-*Note: The register call is blocking by default! If you want non blocking behavior use the optional 'blocking'*
+*Note: The register call is blocking by default! If you want non blocking behavior use the optional `blocking` parameter*
