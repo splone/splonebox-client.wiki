@@ -4,8 +4,7 @@ the "add function" we registered earlier:
 
 ```python
 # ... make sure plug-in is registered and connected!
-# Note here as well, the apikey should be obsolete soon
-result = plug.run("<apikey>", "add", [5,11])
+result = plug.run("<plugin_id>", "add", [5,11])
 
 try:
   res = result.get_result() # blocking by default
