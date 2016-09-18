@@ -13,7 +13,7 @@ here make use of the *RPC* module and **only** implement high level interfaces.
 #### Tasks
 + Implementation of run/register/result calls
 + Manage responses and results
-+ Helpers for remote Functions
++ Helper for remote Functions
 
 ## RPC
 The RPC module implements the connection, serialization and  handling of
